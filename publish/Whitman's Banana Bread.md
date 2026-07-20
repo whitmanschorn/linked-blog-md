@@ -1,21 +1,21 @@
 
 Ingredients
-4 eggs
-4 ripe bananas
-1.5-2 cups of flour (almond, etc)
-1 cup baked sugar
-coconut oil for the pan
-1 teaspoon vanilla extract
-1/2 shot bourbon
-1/2 teaspoon salt
-2 teaspoon flaxseed
-2 teaspoon collagen
-1/2 teaspoon baking powder
-1 heaping teaspoon cocoa powder
-2 splashes of MCT oil
-dark chocolate chips
+- 4 eggs
+- 4 ripe bananas
+- 1.5-2 cups of flour (almond, etc)
+- 1 cup baked sugar
+- coconut oil for the pan
+- 1 teaspoon vanilla extract
+- 1/2 shot bourbon
+- 1/2 teaspoon salt
+- 2 teaspoon flaxseed
+- 2 teaspoon collagen
+- 1/2 teaspoon baking powder
+- 1 heaping teaspoon cocoa powder
+- 2 splashes of MCT oil
+- dark chocolate chips
 
-Steps
+
 1. Bake 3/4 cup of sugar at 300f for 1 hour
 2. mix dry ingredients
 3. mash bananas into a bowl and add wet ingredients, then dry

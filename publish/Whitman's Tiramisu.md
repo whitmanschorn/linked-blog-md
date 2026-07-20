@@ -1,12 +1,10 @@
 Ingredients
-
-
-Mascarpone
-Sugar
-Eggs
-Cream
-Almond milk
-Vanilla
+- Mascarpone
+- Sugar
+- Eggs
+- Cream
+- Almond milk
+- Vanilla
 
 Pull 5 double shots of espresso
 
