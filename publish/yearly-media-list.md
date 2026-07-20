@@ -1,3 +1,6 @@
+---
+title: Yearly Media Lists
+---
 
 ### Reading
 
@@ -10,21 +13,17 @@ This year I finished the [Aubrey–Maturin series](https://en.wikipedia.org/wiki
 * [Inventing the Renaissance: The Myth of a Golden Age](https://www.goodreads.com/book/show/215968557-inventing-the-renaissance) by Ada Palmer
 
 
+
 ### Films
 
-
-D.E.B.S.
-
-The 5000 Fingers of Dr. T
-
-Carmen Jones
-the boy friend 1971
-Defending Your Life
-Sheep Detectives
-_Bagdad Cafe_
-The Adventures of Priscilla, Queen of the Desert
-
-
+- [**The 5,000 Fingers of Dr. T**](https://en.wikipedia.org/wiki/The_5,000_Fingers_of_Dr._T) (1953)
+- [**Carmen Jones**](https://en.wikipedia.org/wiki/Carmen_Jones_(film)) (1954)
+- [**The Boy Friend**](https://en.wikipedia.org/wiki/The_Boy_Friend_(film)) (1971)
+- [**Defending Your Life**](https://en.wikipedia.org/wiki/Defending_Your_Life) (1991)
+- [**The Sheep Detectives**](https://en.wikipedia.org/wiki/The_Sheep_Detectives) (2026)
+- [**Bagdad Cafe**](https://en.wikipedia.org/wiki/Bagdad_Cafe) (1987)
+- [**The Adventures of Priscilla, Queen of the Desert**](https://en.wikipedia.org/wiki/The_Adventures_of_Priscilla,_Queen_of_the_Desert) (1994)
+- [**D.E.B.S.**](https://en.wikipedia.org/wiki/D.E.B.S._(2004_film)) (2004)
 
 
 
