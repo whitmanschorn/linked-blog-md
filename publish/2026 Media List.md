@@ -22,12 +22,35 @@ the boy friend 1971
 Defending Your Life
 Sheep Detectives
 _Bagdad Cafe_
+The Adventures of Priscilla, Queen of the Desert
+
 
 
 
 
 #### Songs
 
+https://open.spotify.com/track/7nkFFHdcmRxvtasIHmnXrs?si=99d72352f401404a
+
+https://open.spotify.com/track/1nM20aRb9Mk7QcvpbjRb9n?si=c1cc843921fc44c2
+
 https://open.spotify.com/track/1FYhlSDuEV5X3yESpaDeJy?si=4d17486547244d30
 
+https://open.spotify.com/track/2Zt8wW5GxJTFCHFBQWxH2F?si=3530816ba1e04d97
 
+
+
+
+Guitar Tab
+
+| Song | Artist | Year | Tab |
+|------|--------|------|-----|
+| Ev'rybody Wants to Be a Cat | The Aristocats (Disney) | 1970 | [UG](https://tabs.ultimate-guitar.com/tab/misc-cartoons/the-aristocats-evrybody-wants-to-be-a-cat-chords-2523855) |
+| Big Yellow Taxi | Joni Mitchell | 1970 | [UG](https://tabs.ultimate-guitar.com/tab/joni-mitchell/big-yellow-taxi-chords-660965) |
+| No Surprises | Radiohead | 1997 | [UG](https://tabs.ultimate-guitar.com/tab/radiohead/no-surprises-chords-1772335) |
+| Float On | Modest Mouse | 2004 | [UG](https://tabs.ultimate-guitar.com/tab/modest-mouse/float-on-chords-587814) |
+| Iris | Goo Goo Dolls | 1998 | [UG](https://tabs.ultimate-guitar.com/tab/goo-goo-dolls/iris-chords-1838724) |
+| Underneath It All | No Doubt | 2002 | [UG](https://tabs.ultimate-guitar.com/tab/no-doubt/underneath-it-all-chords-1206637) |
+| What I Got | Sublime | 1996 | [UG](https://tabs.ultimate-guitar.com/tab/sublime/what-i-got-chords-2553) |
+| Boulevard of Broken Dreams | Green Day | 2004 | [UG](https://tabs.ultimate-guitar.com/tab/green-day/boulevard-of-broken-dreams-chords-146744) |
+| I Will Survive | Gloria Gaynor | 1978 | [UG](https://tabs.ultimate-guitar.com/tab/gloria-gaynor/i-will-survive-chords-3200387) |
