@@ -1,5 +1,5 @@
 ---
-title: "How the Linked Blog Starter works"
+title: How this blog works
 date: 2022-12-30
 ---
 1. I use Obsidian to keep notes, and have a folder called `linked` within my main vault. 
