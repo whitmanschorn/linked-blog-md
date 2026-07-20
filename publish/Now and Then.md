@@ -12,6 +12,7 @@ I will note that my own human limitation is intentional, I bottleneck code going
 
 The first step of freedom for the developer is being able to command the agent from anywhere, but the second step adds a dimension of both power and complexity - orchestating agents in parallel. I don't believe this is a particularly solved problem yet, since it can involve tricky concurrency questions around sensitive operations like migrating the database. However a dev who is intentional with this power can keep smaller tasks in flight while they are still 'heads down' on what would otherwise be all-consuming work. 
 
+To be honest, it is sometimes dizzying the speed at which LLMs can meaningfully contribute to new problems. This effectively means I have no excuse not to fly through challenges as diverse as woodworking, creating a karaoke video, or building the product I've always daydreamed about. 
 
 
 
