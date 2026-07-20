@@ -1,0 +1,4 @@
+- Finished the Aubrey Maturin Series completing _[The Thirteen-Gun Salute](https://en.wikipedia.org/wiki/The_Thirteen-Gun_Salute)_ through _[Blue at the Mizzen](https://en.wikipedia.org/wiki/Blue_at_the_Mizzen "Blue at the Mizzen")_ and could honestly start the whole series again. 
+- Hunchback of Notre Dame
+- Draw in Order to See: A Cognitive History of Architectural Design
+- Lucia Berlin's https://www.goodreads.com/en/book/show/22929586-a-manual-for-cleaning-women # A Manual for Cleaning Women: Selected Stories
