@@ -32,11 +32,20 @@ jobs:
           cp -r temp_blog/. .
           rm -rf temp_blog
           rm -rf temp_md
-      - name: Deploy Vercel
-        uses: amondnet/vercel-action@v20
-        with:
-          # TODO: Update Github Secrets with values
-          vercel-token: ${{ secrets.VERCEL_TOKEN }} # Required
-          vercel-org-id: ${{ secrets.VERCEL_ORG_ID }} # Required
-          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }} # Required
-          vercel-args: "--prod" #Optional
+      # Deploy by calling the Vercel CLI directly rather than
+      # amondnet/vercel-action@v20. That action is deprecated (it still uses
+      # the removed set-output command) and, more importantly, it pinned the
+      # CLI to whatever was the exact newest version at runtime — which broke
+      # deploys whenever a just-published version hadn't propagated to the
+      # runner's npm mirror yet (ETARGET: No matching version found for
+      # vercel@X). Pinning the CLI to a known-good version removes that race.
+      # The org and project are selected via the VERCEL_ORG_ID /
+      # VERCEL_PROJECT_ID env vars, so no `vercel link` or .vercel dir is
+      # needed. To upgrade the CLI later, bump the pinned version below.
+      - name: Deploy to Vercel
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          npx --yes vercel@56.4.0 deploy --prod --yes \
+            --token="${{ secrets.VERCEL_TOKEN }}"
